@@ -1,0 +1,8 @@
+playwright  
+openai
+langchain
+langchain-text-splitters
+tiktoken
+requests
+beautifulsoup4
+lxml
